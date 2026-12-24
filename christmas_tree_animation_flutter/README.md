@@ -50,7 +50,7 @@ lib/
 ### Clone & Run
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/proGabby/flutter-3d-lab.git
 cd flutter_3d_simulations/christmas_tree_animation_flutter
 flutter pub get
 flutter run
