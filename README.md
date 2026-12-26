@@ -9,6 +9,7 @@ Each simulation lives in its own standalone Flutter project directory.
 | Project | Description | Link |
 | --- | --- | --- |
 | `christmas_tree_animation_flutter` | **NOËL** — Interactive 3D Christmas tree with orbit/zoom controls, raycasted ornaments/gifts/star, ACES color palettes, fairy-light modes, snow/breeze physics, and synthesized WAV chimes. | [View README](christmas_tree_animation_flutter/README.md) |
+| `new_year_fireworks_flutter` | **NEW YEAR** — Interactive 3D fireworks over a waterfront city skyline with tap-to-launch raycasting, water reflections, smoke trails, 4 shell types, and synthesized boom/crackle audio. | [View README](new_year_fireworks_flutter/README.md) |
 
 ## Shared Technical Approach
 
