@@ -5,16 +5,14 @@ An interactive 3D Christmas tree simulation built in pure Flutter using custom 3
 ## Preview
 
 <p align="center">
-  <img src="docs/screenshot.jpg" alt="NOËL — Interactive 3D Christmas Tree Screenshot" width="320" />
+  <img src="docs/screenshot.jpg" alt="NOËL — Interactive 3D Christmas Tree Screenshot" width="300" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="docs/demo.gif" alt="NOËL — Interactive 3D Christmas Tree Demo" width="300" />
 </p>
 
 <p align="center">
-  <video src="docs/demo.mp4" controls width="320">
-    <a href="docs/demo.mp4">Watch screen recording (MP4)</a>
-  </video>
+  <a href="docs/demo.mp4">Watch full HD recording (MP4)</a>
 </p>
-
-> If your Markdown viewer doesn't render inline `<video>`, open [docs/demo.mp4](docs/demo.mp4) directly.
 
 ## Features
 
