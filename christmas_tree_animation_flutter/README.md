@@ -2,6 +2,20 @@
 
 An interactive 3D Christmas tree simulation built in pure Flutter using custom 3D projection, depth-sorted `CustomPainter` rendering (`Vertices.raw`, `drawAtlas`, and `BlendMode.plus`), procedural sprite atlases, spring/particle physics, 3D raycasting, and synthesized chime audio.
 
+## Preview
+
+<p align="center">
+  <img src="docs/screenshot.jpg" alt="NOËL — Interactive 3D Christmas Tree Screenshot" width="320" />
+</p>
+
+<p align="center">
+  <video src="docs/demo.mp4" controls width="320">
+    <a href="docs/demo.mp4">Watch screen recording (MP4)</a>
+  </video>
+</p>
+
+> If your Markdown viewer doesn't render inline `<video>`, open [docs/demo.mp4](docs/demo.mp4) directly.
+
 ## Features
 
 - **Interactive 3D Camera**: Drag to orbit, pinch or scroll to zoom, toggle auto-rotation, and reset the camera view.
